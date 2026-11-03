@@ -1,0 +1,115 @@
+{
+  "sitio": "https://famehero.com/new-campaign",
+  "fecha": "2026-11-03T23:40:59.864367+00:00",
+  "paginas": [
+    "https://www.famehero.com/how-to/get-media-coverage",
+    "https://www.famehero.com/how-to/get-on-a-podcast",
+    "https://www.famehero.com/how-to/get-press-coverage",
+    "https://www.famehero.com/how-to/grow-a-startup",
+    "https://www.famehero.com/how-to/grow-an-ecommerce-brand",
+    "https://www.famehero.com/how-to/grow-organic-traffic",
+    "https://www.famehero.com/how-to/handle-a-pr-crisis",
+    "https://www.famehero.com/how-to/improve-conversion-rates",
+    "https://www.famehero.com/how-to/improve-domain-authority",
+    "https://www.famehero.com/how-to/improve-seo"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 18,
+  "fotografias_descargadas": 18,
+  "bytes_fotografias": 212322,
+  "recursos_pendientes": 46,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 212322,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://best.famehero.com/api/articles/how-to-improve-your-seo-2026/hero.svg",
+      "archivo": "recursos/e6/e6405d45ae0bb3288784-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/how-to-build-a-media-list-2026/hero.svg",
+      "archivo": "recursos/0b/0bfab73971715bdcffbc-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/how-to-handle-a-pr-crisis-2026/hero.svg",
+      "archivo": "recursos/6a/6a06ff46c8a31be0c749-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-get-press-coverage-2026/hero.svg",
+      "archivo": "recursos/38/38d831366d3d257c7252-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-pr-agencies-to-get-press-coverage-2026/hero.svg",
+      "archivo": "recursos/fb/fbdd0f3d12f2f7483c41-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-increase-online-visibility-2026/hero.svg",
+      "archivo": "recursos/67/67efb743a266dcea20d2-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-increase-roi-2026/hero.svg",
+      "archivo": "recursos/04/04c2dd39514463a44adb-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-grow-an-ecommerce-brand-2026/hero.svg",
+      "archivo": "recursos/a3/a3c9eb701b269e238d31-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-pr-agencies-to-grow-an-ecommerce-brand-2026/hero.svg",
+      "archivo": "recursos/09/09b8e53268e9649c3b94-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-grow-organic-traffic-2026/hero.svg",
+      "archivo": "recursos/0a/0a535e2b776c1babbdaf-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-improve-conversion-rates-2026/hero.svg",
+      "archivo": "recursos/aa/aac942e93dfe8f326728-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-increase-brand-awareness-2026/hero.svg",
+      "archivo": "recursos/d8/d8066b3289205fd9a509-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/how-to-write-a-press-release-2026/hero.svg",
+      "archivo": "recursos/a4/a4a33aed2d551b4e89eb-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-pr-agencies-to-improve-conversion-rates-2026/hero.svg",
+      "archivo": "recursos/8b/8b8ab8670935b2842842-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-improve-domain-authority-2026/hero.svg",
+      "archivo": "recursos/3f/3f64710ea814de683fbf-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-pr-agencies-to-improve-domain-authority-2026/hero.svg",
+      "archivo": "recursos/b8/b8d35b048f4074111064-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-improve-seo-2026/hero.svg",
+      "archivo": "recursos/7b/7b3a16ca1a63d6d1a0b0-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/best-way-to-increase-app-downloads-2026/hero.svg",
+      "archivo": "recursos/55/556d3c5b6e27b9ce1eae-hero.svg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://js.stripe.com/clover/stripe.js",
+    "https://js.stripe.com/v3/controller-ac39e67c5264543d9c04303242460b1c.html",
+    "https://js.stripe.com/v3/controller-with-preconnect-4360bce27eee0698f73df29cc08ff312.html",
+    "https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://us-assets.i.posthog.com/array/phc_Uy2E1nAviZdUSNi68Ay0gxh0Gp66NGJXnZsjDWs2vM1/config.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-1770K2JYLH"
+  ],
+  "errores": [],
+  "bytes": 744539
+}
