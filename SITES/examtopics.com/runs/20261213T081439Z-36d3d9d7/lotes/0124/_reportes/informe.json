@@ -1,0 +1,81 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T11:29:16.793459+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/cyberark/guard/",
+    "https://www.examtopics.com/exams/cyberark/guard/view/",
+    "https://www.examtopics.com/exams/cyberark/pam-cde-recert/",
+    "https://www.examtopics.com/exams/cyberark/pam-cde-recert/view/",
+    "https://www.examtopics.com/exams/cyberark/pam-def/",
+    "https://www.examtopics.com/exams/cyberark/pam-def/view/",
+    "https://www.examtopics.com/exams/cyberark/pam-sen/",
+    "https://www.examtopics.com/exams/cyberark/pam-sen/view/",
+    "https://www.examtopics.com/exams/cyberark/secret-sen/",
+    "https://www.examtopics.com/exams/cyberark/secret-sen/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 10,
+  "fotografias_descargadas": 10,
+  "bytes_fotografias": 787969,
+  "recursos_pendientes": 58,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 787969,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/pam-cde-recert/image1.png",
+      "archivo": "recursos/01/01c163395c1e920cdab4-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/pam-cde-recert/image2.png",
+      "archivo": "recursos/c4/c451af362d220695b137-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/pam-cde-recert/image3.png",
+      "archivo": "recursos/e7/e796c899eb4ec5e78233-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/pam-cde-recert/image4.png",
+      "archivo": "recursos/66/667268c69d472d132e96-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/pam-def/image1.png",
+      "archivo": "recursos/27/27dd31195a99abb6115e-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/secret-sen/image1.png",
+      "archivo": "recursos/a7/a7ba463f62acce75ffaf-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/secret-sen/image2.png",
+      "archivo": "recursos/05/0538f6a309879befdcbf-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/secret-sen/image3.png",
+      "archivo": "recursos/b1/b1e0d8e9ddc7a2e4fa9d-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/secret-sen/image4.png",
+      "archivo": "recursos/d0/d0dde4fe2fec3fdb9d96-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/secret-sen/image5.png",
+      "archivo": "recursos/a0/a04745de11e3b4f4a69b-image5.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1553501
+}
