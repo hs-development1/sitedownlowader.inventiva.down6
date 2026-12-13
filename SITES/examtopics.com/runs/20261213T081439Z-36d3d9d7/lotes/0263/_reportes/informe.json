@@ -1,0 +1,45 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T15:18:32.991561+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/isa/cybersecurity-fundamentals-specialist/",
+    "https://www.examtopics.com/exams/isa/cybersecurity-fundamentals-specialist/view/",
+    "https://www.examtopics.com/exams/isa/ic33-isa-iec-62443-cybersecurity-risk-assessment-specialist/",
+    "https://www.examtopics.com/exams/isa/ic33-isa-iec-62443-cybersecurity-risk-assessment-specialist/view/",
+    "https://www.examtopics.com/exams/isa/ic34-isa-iec-62443-cybersecurity-design-specialist/",
+    "https://www.examtopics.com/exams/isa/ic34-isa-iec-62443-cybersecurity-design-specialist/view/",
+    "https://www.examtopics.com/exams/isa/isa-iec-62443-cybersecurity-maintenance-specialist/",
+    "https://www.examtopics.com/exams/isa/isa-iec-62443-cybersecurity-maintenance-specialist/view/",
+    "https://www.examtopics.com/exams/isaca/",
+    "https://www.examtopics.com/exams/isaca/aaia/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 1,
+  "fotografias_descargadas": 1,
+  "bytes_fotografias": 28300,
+  "recursos_pendientes": 49,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 28300,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/cybersecurity-fundamentals-specialist/image1.png",
+      "archivo": "recursos/1d/1d95436079f0a02e17b7-image1.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 763290
+}
