@@ -1,0 +1,53 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T13:29:51.090624+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/guidewire/insurancesuite-analyst/",
+    "https://www.examtopics.com/exams/guidewire/insurancesuite-analyst/view/",
+    "https://www.examtopics.com/exams/guidewire/insurancesuite-developer/",
+    "https://www.examtopics.com/exams/guidewire/insurancesuite-developer/view/",
+    "https://www.examtopics.com/exams/haad/",
+    "https://www.examtopics.com/exams/haad/haad-rn/",
+    "https://www.examtopics.com/exams/haad/haad-rn/view/",
+    "https://www.examtopics.com/exams/hashicorp/",
+    "https://www.examtopics.com/exams/hashicorp/terraform-associate-003/",
+    "https://www.examtopics.com/exams/hashicorp/terraform-associate-003/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 3,
+  "fotografias_descargadas": 3,
+  "bytes_fotografias": 174989,
+  "recursos_pendientes": 51,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 174989,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/insurancesuite-developer/image1.png",
+      "archivo": "recursos/4b/4bbbb53194f32cac6b08-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/insurancesuite-developer/image2.png",
+      "archivo": "recursos/a1/a141f315c2f4d5a65c72-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/terraform-associate-003/image1.png",
+      "archivo": "recursos/47/47531fb62d954563c7aa-image1.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 832756
+}
